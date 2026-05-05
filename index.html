@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch⏱️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Background blurred circles -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <main class="container">
+        <!-- Main Stopwatch Box -->
+        <section class="stopwatch-card">
+            <h1>STOP WATCH⏱️</h1>
+
+            <!-- Time Display Area -->
+            <div class="display-container">
+                <div class="display" id="display">
+                    <span id="minutes">00</span>:<span id="seconds">00</span><small class="milliseconds"
+                        id="milliseconds">.00</small>
+                </div>
+            </div>
+
+            <!-- Buttons Area -->
+            <div class="controls">
+                <!-- Start Button -->
+                <button id="startBtn" class="btn-start">
+                    <i class="fas fa-play"></i> Start
+                </button>
+
+                <!-- Pause Button (Hidden at first) -->
+                <button id="pauseBtn" class="btn-pause">
+                    <i class="fas fa-pause"></i> Pause
+                </button>
+
+                <!-- Lap Button -->
+                <button id="lapBtn" class="btn-lap" disabled>
+                    <i class="fas fa-flag"></i> Lap
+                </button>
+
+                <!-- Reset Button -->
+                <button id="resetBtn" class="btn-reset">
+                    <i class="fas fa-rotate-left"></i> Reset
+                </button>
+            </div>
+
+            <!-- Laps Recorded List -->
+            <div class="laps-container" id="lapsList">
+                <!-- Laps will appear here when you click Lap -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Javascript File Link -->
+    <script src="script.js"></script>
+</body>
+
+</html>
